@@ -1,0 +1,10 @@
+{
+  "name": "fusionpanda prompt arsenal",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "docs-preview",
+      "command": "bash .cursor/preview.sh"
+    }
+  ]
+}

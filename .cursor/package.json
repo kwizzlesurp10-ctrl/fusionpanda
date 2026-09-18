@@ -1,0 +1,10 @@
+{
+  "name": "fusionpanda-devtools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local markdown authoring/review tooling for the fusionpanda prompt collection.",
+  "devDependencies": {
+    "markdown-it": "14.1.0",
+    "markdownlint-cli2": "0.14.0"
+  }
+}
